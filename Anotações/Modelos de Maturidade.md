@@ -78,5 +78,3 @@ Cada prática da Área Prática está associada a um nível, e uma organização
 * **Nível de capacidade:** Grau de desempenho de uma organização em uam área de prática específica.
 
 * **Nível de maturidade:** Avalia a evolução da organização com base em um conjunto predefinido de áreas de prática.
-
-
