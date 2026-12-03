@@ -1,5 +1,7 @@
 # Qualidade de Software
 
+Anotação referente aos slide [ES1-2026.2-Parte-12.pdf](../Slides/ES1-2026.2-Parte-12.pdf)
+
 ## Oque é qualidade de software?
 
 Diz respeito ao protudo atender as necessidades dos usuários e estar de acorpo com padrões previamente definidos. QUalidade é **relativa** então depende do contexto escolhido.
@@ -41,5 +43,3 @@ Para obter qualidade é preciso que **durante o desenvolvimento** do produto sej
 | Orientada a processos                                           | Orientada a produtos                                                      |
 | Utiliza monitoramento para avaliar e melhorar os processos      | Utiliza revisões e testes para avalisar o produto                         |
 | Procura garantir que a equipe está trabalhando de forma correta | Procura avaliar se o produto está em conformidade com o que foi definido. |
-
-
