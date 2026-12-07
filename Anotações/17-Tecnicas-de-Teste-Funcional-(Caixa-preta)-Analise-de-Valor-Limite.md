@@ -49,5 +49,3 @@ Assim, essa técnica explora os **limites dos valores** para projetar os casos d
   * CT3: 31
   
   <img src="file:///C:/Users/dyego/AppData/Roaming/marktext/images/2026-12-07-15-40-38-image.png" title="" alt="" data-align="center">
-
-
