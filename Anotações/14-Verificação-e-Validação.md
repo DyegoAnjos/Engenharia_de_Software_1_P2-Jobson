@@ -2,7 +2,7 @@
 
 Anotação referente aos slide [ES1-2026.2-Parte-14.pdf](../Slides/ES1-2026.2-Parte-14.pdf)
 
-
+---
 
 Verificação e validação englobam atividades de **controle de qualidade**, então elas alaviam o produto que foi gerado. 
 

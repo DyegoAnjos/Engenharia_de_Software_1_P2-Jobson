@@ -2,6 +2,8 @@
 
 Anotação referente aos slide [ES1-2026.2-Parte-12.pdf](../Slides/ES1-2026.2-Parte-12.pdf)
 
+---
+
 ## Oque é qualidade de software?
 
 Diz respeito ao protudo atender as necessidades dos usuários e estar de acorpo com padrões previamente definidos. QUalidade é **relativa** então depende do contexto escolhido.

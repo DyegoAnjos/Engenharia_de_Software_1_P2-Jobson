@@ -2,6 +2,8 @@
 
 Anotação referente aos slide [ES1-2026.2-Parte-16.pdf](../Slides/ES1-2026.2-Parte-16.pdf)
 
+---
+
 ## Classes de Equivalência
 
 Todo item de teste possui entradas, que possuem um **domínio**, que é o **conjunto de valores que podem ser aplicados aquela entrada.**

@@ -2,6 +2,8 @@
 
 Anotação referente aos slide [ES1-2026.2-Parte-15.pdf](../Slides/ES1-2026.2-Parte-15.pdf)
 
+---
+
 ## Teste
 
 **Objetivo do teste:** O Objetivo do teste é mostrar que o software **contém** falhar, ou, **refutar** a hipótese de que o software está correto.
@@ -143,8 +145,6 @@ Os teste possuem 3 dimensões:
 * **Teste beta:** O usuário testa em um  <u>ambiente real</u> onde os próprios usuários registram as falhas encontradas.
 
 <img src="file:///C:/Users/dyego/AppData/Roaming/marktext/images/2026-12-07-11-14-25-image.png" title="" alt="" data-align="center">
-
-
 
 ### Resumo:
 
